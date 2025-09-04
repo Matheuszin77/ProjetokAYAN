@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Tutorial</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__content">
+      <a href="#" class="logo">
+        <img class="logo__img" src="logo.svg" alt="logo">
+      </a>
+  
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="#">Leis </a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#">Decretos</a>
+          </li>
+           <li class="nav__item">
+            <a class="nav__link" href="#">Editais</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="container">
+
+        <div class="slider">
+            <img class="active" src="img-1.jpg" alt="Image" />
+            <img src="img-2.jpg" alt="Image" />
+            <img src="img-3.jpg" alt="Image" />
+        </div>
+
+        <div class="navigation-button" id="navButtons"></div>
+
+        <button id="prevButton" class="nav-button prev">&#10094;</button>
+        <button id="nextButton" class="nav-button next">&#10095;</button>
+
+    </div>
+  
+    <!-- Principal Section -->
+    <section id="principal" class="py-20 bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 fade-in">Principais Leis Fiscais</h2>
+            <div class="grid md:grid-cols-2 gap-8 fade-in">
+                <div class="bg-gray-50 dark:bg-gray-700 p-6 rounded-lg law-card" onclick="toggleAccordion('accordion1')">
+                    <h3 class="text-2xl font-semibold mb-4">Código Tributário Nacional (CTN) - Lei 5.172/1966</h3>
+                    <p class="mb-4">Regulamenta o sistema tributário nacional, definindo o conceito de tributo, direitos e obrigações dos contribuintes, além de procedimentos administrativos e judiciais.</p>
+                    <div id="accordion1" class="accordion-content">
+                        <p>Aplicação: Abrange impostos federais, estaduais e municipais. Importante para entender a validade fiscal.</p>
+                        <p>Últimas alterações: Atualizações em 2019 para adequação à legislação moderna.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-700 p-6 rounded-lg law-card" onclick="toggleAccordion('accordion2')">
+                    <h3 class="text-2xl font-semibold mb-4">Lei das Sociedades Anônimas (Lei 6.404/1976)</h3>
+                    <p class="mb-4">Estabelece as normas para constituição e funcionamento de sociedades anônimas, incluindo aspectos tributários como dividendos e lucros.</p>
+                    <div id="accordion2" class="accordion-content">
+                        <p>Aplicação: Para empresas de médio e grande porte, regulando emissões de ações e responsabilidade fiscal.</p>
+                        <p>Últimas alterações: Reformas em 2020 para digitalização de processos.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-700 p-6 rounded-lg law-card" onclick="toggleAccordion('accordion3')">
+                    <h3 class="text-2xl font-semibold mb-4">Lei de Responsabilidade Fiscal (Lei Complementar 101/2000)</h3>
+                    <p class="mb-4">Define regras para gestão fiscal pública, evitando déficit público através de transparência e controle orçamentário.</p>
+                    <div id="accordion3" class="accordion-content">
+                        <p>Aplicação: Governos federais, estaduais e municipais devem aderir a limites de endividamento.</p>
+                        <p>Últimas alterações: Revisões anuais para aderência a políticas econômicas.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-700 p-6 rounded-lg law-card" onclick="toggleAccordion('accordion4')">
+                    <h3 class="text-2xl font-semibold mb-4">Estatuto da Criança e do Adolescente (ECA - Lei 8.069/1990)</h3>
+                    <p class="mb-4">Protege direitos de crianças e adolescentes, com impactos indiretos em isenções fiscais para entidades assistenciais.</p>
+                    <div id="accordion4" class="accordion-content">
+                        <p>Aplicação: Benefícios fiscais para ONGs e programas educacionais visando menores carentes.</p>
+                        <p>Últimas alterações: Atualizações em 2014 para incluir novas tecnologias.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+   <div class="shell">
+    <div class="card" role="region" aria-labelledby="titulo-form">
+    <header>
+    <div class="logo" aria-hidden="true">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M5 6h14M5 12h14M5 18h9" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    </svg>
+    </div>
+    <div>
+    <h1 class="title" id="titulo-form">Cadastro de Leis</h1>
+
+    </div>
+
+    </header>
+
+
+            <form action="#" method="post" novalidate>
+            <div class="grid grid-cols-2">
+            <div class="field">
+            <label for="decreto" class="required">Decreto</label>
+            <input id="decreto" name="decreto" type="text" placeholder="Ex.: Decreto nº 12.345/2025" required aria-describedby="hint-decreto" />
+            <div class="hint" id="hint-decreto">Informe o identificador oficial (número/ano).</div>
+            </div>
+            <div class="field">
+            <label for="redatores" class="required">Redatores</label>
+            <input id="redatores" name="redatores" type="text" placeholder="Ex.: Maria Souza; João Lima" required aria-describedby="hint-redatores" />
+            <div class="hint" id="hint-redatores">Separe múltiplos nomes por ponto e vírgula (;).</div>
+            </div>
+            </div>
+
+
+            <div class="field">
+            <label for="teor" class="required">Teor</label>
+            <textarea id="teor" name="teor" placeholder="Cole ou escreva o teor integral da lei/decreto." required aria-describedby="hint-teor"></textarea>
+            <div class="hint" id="hint-teor">Campo de texto livre. Utilize parágrafos para facilitar a leitura.</div>
+            </div>
+
+
+            <div class="toolbar">
+            <button type="reset" class="btn" title="Limpar campos">Limpar</button>
+            <button type="submit" class="btn btn-primary" title="Salvar cadastro">Salvar cadastro</button>
+            </div>
+
+
+        <p class="footer-note">Campos marcados com <span style="color: var(--danger);">*</span> são obrigatórios.</p>
+        </form>
+        </div>
+        </div>
+        
+    
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  
+
+</body>
+
+</html>
+</body>
+</html>
